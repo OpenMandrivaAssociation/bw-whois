@@ -1,10 +1,10 @@
 Summary:	Enhanced WHOIS client on steroids
 Name:		bw-whois
 Version:	5.0
-Release:	3
+Release:	4
 License:	GPL or Artistic
 Group:          Networking/Other
-URL:		https://whois.bw.org
+URL:		https://bw.org/2019/03/19/bw-whois/?ref
 Source0:	whois-%{version}.tar.bz2
 Patch0:		whois-config.diff
 BuildArch:      noarch
