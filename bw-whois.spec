@@ -21,7 +21,7 @@ find the ownership of a domain now and then.
 %prep
 
 %setup -q -n whois-%{version}
-%patch0 -p1
+%patch 0 -p1
 
 %build
 
